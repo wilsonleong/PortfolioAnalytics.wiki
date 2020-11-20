@@ -1,5 +1,3 @@
-Welcome to the Portfolio Analytics wiki!
-
 TO DO LIST:
 
 1) plot nicer charts showing composition (requires remapping of categories by region & sector)
