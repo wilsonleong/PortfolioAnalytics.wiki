@@ -13,3 +13,5 @@
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/top%20holdings.png)
 
 ![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/portfolio%20composition.png)
+
+Note: Yes I know, MongoDB is an overkill for this, but that's my way to familiarise myself with NoSQL!
