@@ -14,4 +14,4 @@
 
 ![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/portfolio%20composition.png)
 
-Note: Yes I know, MongoDB is an overkill for this, but that's my way to familiarise myself with NoSQL!
+Note: Yes I know, MongoDB might be an overkill for this, but that's my way to familiarise myself with NoSQL!
