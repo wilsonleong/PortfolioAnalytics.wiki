@@ -7,12 +7,12 @@
 
 ## Example output
 
-![Portfolio Summary](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/summary.png)
-
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/cost%20vs%20valuation.png)
+
+![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/portfolio%20composition.png)
 
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/top%20holdings.png)
 
-![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/portfolio%20composition.png)
+![Portfolio Summary](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/summary.png)
 
 Note: Yes I know, MongoDB might be an overkill for this. It was not a technical choice, it's my way to familiarise myself with NoSQL :)
