@@ -1,4 +1,5 @@
 ## Backlog / To Do List
+URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 1. plot nicer charts showing composition (requires remapping of categories by region & sector)
     https://matplotlib.org/gallery/pie_and_polar_charts/nested_pie.html#sphx-glr-gallery-pie-and-polar-charts-nested-pie-py
 2. add returns of YTD 1W 1M 3M 6M 1Y 3Y 5Y (requires valuation at each of these beginning dates)
