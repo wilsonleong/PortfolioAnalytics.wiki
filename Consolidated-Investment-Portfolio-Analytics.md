@@ -11,6 +11,10 @@
 
 ![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/portfolio%20composition.png)
 
+![Currency Exposure](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/currency%20exposure.png)
+
+![Asset Allocation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/asset%20allocation.png)
+
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/top%20holdings.png)
 
 ![Portfolio Summary](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/summary.png)
