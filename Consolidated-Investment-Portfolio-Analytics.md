@@ -13,6 +13,8 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/top%20holdings.png)
 
+![Last 1Y PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/last_1Y_pnl.png)
+
 ![Portfolio Summary](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/summary.png)
 
 Note: Yes I know, MongoDB might be an overkill for this. It was not a technical choice, it's my way to familiarise myself with NoSQL :)
