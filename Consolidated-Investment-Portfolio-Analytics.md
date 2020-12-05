@@ -5,13 +5,13 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/cost%20vs%20valuation.png)
 
-![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/portfolio%20composition.png)
+![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioComposition.png)
 
-![Currency Exposure & Asset Allocation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/currency%20exposure%20and%20asset%20allocation.png)
+![Currency Exposure & Asset Allocation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/CurrencyExposureAndAssetAllocation.png)
 
-![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/top%20holdings.png)
+![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldings.png)
 
-![Last 1Y PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/last_1Y_pnl.png)
+![Last 1Y PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Last_1Y_PnL.png)
 
 ![Portfolio Summary](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/summary.png)
 
