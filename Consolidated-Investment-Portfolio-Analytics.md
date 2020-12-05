@@ -9,10 +9,6 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Currency Exposure & Asset Allocation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/currency%20exposure%20and%20asset%20allocation.png)
 
-![Currency Exposure](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/currency%20exposure.png)
-
-![Asset Allocation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/asset%20allocation.png)
-
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/top%20holdings.png)
 
 ![Last 1Y PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/last_1Y_pnl.png)
