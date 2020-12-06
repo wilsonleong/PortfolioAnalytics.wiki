@@ -3,7 +3,11 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ## Example output
 
+![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Performance.png)
+
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/CostVsValuation.png)
+
+![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Last_6M_PnL.png)
 
 ![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioComposition.png)
 
@@ -12,9 +16,5 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 ![Holdings by Fund Manager](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioCompositionByFundHouse.png)
 
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldings.png)
-
-![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Last_6M_PnL.png)
-
-![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Performance.png)
 
 Note: Yes I know, MongoDB might be an overkill for this. It was not a technical choice, it's my way to familiarise myself with NoSQL :)
