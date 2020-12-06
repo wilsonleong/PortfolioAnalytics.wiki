@@ -7,7 +7,7 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/CostVsValuation.png)
 
-![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Last_6M_PnL.png)
+![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Last_6M_RealisedPnL.png)
 
 ![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioComposition.png)
 
