@@ -3,7 +3,7 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ## Example output
 
-![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Performance.png)
+![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioPerformance.png)
 
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/CostVsValuation.png)
 
