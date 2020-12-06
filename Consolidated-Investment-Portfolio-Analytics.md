@@ -4,7 +4,7 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/blob/main/README.md
 ## Backlog / To Do List
 URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
-## Example output
+## Output
 
 ![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioPerformance.png)
 
