@@ -13,7 +13,7 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldings.png)
 
-![Last 1Y PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Last_1Y_PnL.png)
+![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Last_6M_PnL.png)
 
 ![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Performance.png)
 
