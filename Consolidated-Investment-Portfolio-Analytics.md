@@ -1,5 +1,5 @@
 ## Project Description
-URL: https://github.com/wilsonleong/PortfolioAnalytics/blob/main/README.md
+URL: https://github.com/wilsonleong/PortfolioAnalytics#consolidated-investment-portfolio-analytics
 
 ## Backlog / To Do List
 URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
