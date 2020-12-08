@@ -16,6 +16,8 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Currency Exposure & Asset Allocation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/CurrencyExposureAndAssetAllocation.png)
 
+![Product Type Breakdown](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioCompositionBySecurityType.png)
+
 ![Holdings by Fund Manager](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioCompositionByFundHouse.png)
 
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldings.png)
