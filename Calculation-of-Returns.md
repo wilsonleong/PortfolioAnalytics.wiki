@@ -9,7 +9,7 @@ Generally speaking, there are 2 types of returns that can be calculated:
 
 ## Internal Rate of Return (IRR)
 (to be completed)
-Reference: https://www.thebalance.com/calculate-your-internal-rate-of-return-2388562
+<br>Reference: https://www.thebalance.com/calculate-your-internal-rate-of-return-2388562
 
 ## Annualised Return
 (to be completed)
