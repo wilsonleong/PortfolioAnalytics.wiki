@@ -5,6 +5,7 @@ Generally speaking, there are 2 types of returns that can be calculated:
 * Money-weighted rate of return (MWRR), i.e. Internal Rate of Return (IRR)
 
 ## Internal Rate of Return (IRR)
-
+(to be completed)
 
 ## Modified Dietz Return
+(to be completed)
