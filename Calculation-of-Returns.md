@@ -9,3 +9,6 @@ Generally speaking, there are 2 types of returns that can be calculated:
 
 ## Modified Dietz Return
 (to be completed)
+
+## Annualised Return
+(to be completed)
