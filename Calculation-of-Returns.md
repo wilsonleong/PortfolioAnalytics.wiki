@@ -20,6 +20,7 @@ Formula:<br>
 ## Modified Dietz Return
 Modified Dietz Return is a time-weighted calculation. This method is suitable for calculating returns for mutual funds as fund managers, because it emphasizes on the overall returns of the investment strategy, rather than the timing of cash flows (i.e. investors deposits & withdrawals).
 <p>
+Formula:<br>
 ![](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/calc_md.png)
 <br>Source: https://www.canadianportfoliomanagerblog.com/how-to-calculate-your-modified-dietz-rate-of-return/
 
