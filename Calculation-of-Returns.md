@@ -3,7 +3,7 @@
 Generally speaking, there are 2 types of returns that can be calculated:
 * Money-weighted rate of return (MWRR), i.e. Internal Rate of Return (IRR)
 * Time-weighted rate of return (TWRR), i.e. Modified Dietz Return
-In my portfolio performance calculations, I use IRR.
+<br><br>In my portfolio performance calculations, I use IRR.
 
 ## Annualised Return
 Accumulative Returns should be annualised when the period is beyond 1Y, so that they can be compared against different periods like for like.
