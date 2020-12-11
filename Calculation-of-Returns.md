@@ -7,6 +7,9 @@ In my portfolio performance calculations, I use IRR.
 
 ## Annualised Return
 Accumulative Returns should be annualised when the period is beyond 1Y, so that they can be compared against different periods like for like.
+<br><br>
+Formula:
+<br>![Annualised Return Calculation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/calc_annualisedreturn.png)
 
 ## Internal Rate of Return (IRR)
 The IRR is a money-weighted calculation. It provides a more accurate calculation of returns on the investment as an investor.
