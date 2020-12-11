@@ -18,10 +18,10 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldings.png)
 
+![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldingsPerformance.png)
+
 ![Product Type Breakdown](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioCompositionBySecurityType.png)
 
 ![Holdings by Fund Manager](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioCompositionByFundHouse.png)
-
-![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldingsPerformance.png)
 
 Note: Yes I know, MongoDB might be an overkill for this. It was not a technical choice, it's my way to familiarise myself with NoSQL :)
