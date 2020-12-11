@@ -14,7 +14,7 @@ Formula:
 ## Internal Rate of Return (IRR)
 The IRR is a money-weighted calculation. It provides a more accurate calculation of returns on the investment as an investor.
 <br><br>
-The calculation is done by the XIRR function using the scipy library.
+The calculation is done by the XIRR function using the **scipy** library.
 
 Formula:
 <br>![IRR Calculation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/calc_irr.png)
