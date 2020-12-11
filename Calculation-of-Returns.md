@@ -7,10 +7,10 @@ Generally speaking, there are 2 types of returns that can be calculated:
 Accumulative Returns should be annualised when the period is beyond 1Y, so that they can be compared against different periods like for like.
 
 ## Modified Dietz Return
-(to be completed)
+Modified Dietz Return is a time-weighted calculation. This method is suitable for calculating returns for mutual funds as fund managers, because it emphasizes on the overall returns of the investment strategy, rather than the timing of cash flows (i.e. investors deposits & withdrawals).
 
 ## Internal Rate of Return (IRR)
-(to be completed)
+The IRR is a money-weighted calculation. It provides a more accurate calculation of returns on the investment as an investor.
 <br>Reference: https://www.thebalance.com/calculate-your-internal-rate-of-return-2388562
 
 ## Annualised Return
