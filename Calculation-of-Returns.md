@@ -15,6 +15,6 @@ The IRR is a money-weighted calculation. It provides a more accurate calculation
 <p>
 The calculation is done by the XIRR function using the scipy library.
 
-Formula:
+Formula:<br>
 ![](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/calc_irr.png)
 <br>Source: https://www.investopedia.com/terms/i/irr.asp
