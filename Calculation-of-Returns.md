@@ -12,7 +12,7 @@ Modified Dietz Return is a time-weighted calculation. This method is suitable fo
 
 ## Internal Rate of Return (IRR)
 The IRR is a money-weighted calculation. It provides a more accurate calculation of returns on the investment as an investor.
-<p>The calculation is done by the XIRR function using the **scipy** library.
-<br><br>
+<p>
+The calculation is done by the XIRR function using the **scipy** library.
+<p>
 Reference: https://www.thebalance.com/calculate-your-internal-rate-of-return-2388562
-
