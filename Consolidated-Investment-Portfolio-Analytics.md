@@ -20,6 +20,8 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldingsPerformance.png)
 
+![Leaders and Laggers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/LeadersAndLaggers.png)
+
 ![Product Type Breakdown](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioCompositionBySecurityType.png)
 
 ![Holdings by Fund Manager](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioCompositionByFundHouse.png)
