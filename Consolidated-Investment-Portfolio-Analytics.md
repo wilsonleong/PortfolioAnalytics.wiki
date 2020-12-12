@@ -6,24 +6,24 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ## Example Output
 
-![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/PortfolioPerformance.png)
+![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioPerformance.png)
 
-![Gainers and Losers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/GainersAndLosers.png)
+![Gainers and Losers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/GainersAndLosers.png)
 
-![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/CostVsValuation.png)
+![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/CostVsValuation.png)
 
-![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/Last_6M_RealisedPnL.png)
+![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/Last_6M_RealisedPnL.png)
 
-![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/PortfolioComposition.png)
+![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioComposition.png)
 
-![Asset Allocation & Currency Exposure](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/AssetAllocationAndCurrencyExposure.png)
+![Asset Allocation & Currency Exposure](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/AssetAllocationAndCurrencyExposure.png)
 
-![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/TopHoldings.png)
+![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldings.png)
 
-![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/TopHoldingsPerformance.png)
+![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldingsPerformance.png)
 
-![Product Type Breakdown](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/PortfolioCompositionBySecurityType.png)
+![Product Type Breakdown](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioCompositionBySecurityType.png)
 
-![Holdings by Fund Manager](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/wiki/PortfolioCompositionByFundHouse.png)
+![Holdings by Fund Manager](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioCompositionByFundHouse.png)
 
 Note: Yes I know, MongoDB might be an overkill for this. It was not a technical choice, it's my way to familiarise myself with NoSQL :)
