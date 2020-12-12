@@ -8,6 +8,8 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioPerformance.png)
 
+![Leaders and Laggers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/LeadersAndLaggers.png)
+
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/CostVsValuation.png)
 
 ![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/Last_6M_RealisedPnL.png)
@@ -19,8 +21,6 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldings.png)
 
 ![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/TopHoldingsPerformance.png)
-
-![Leaders and Laggers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/LeadersAndLaggers.png)
 
 ![Product Type Breakdown](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioCompositionBySecurityType.png)
 
