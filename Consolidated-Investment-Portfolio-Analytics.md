@@ -8,7 +8,7 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/PortfolioPerformance.png)
 
-![Leaders and Laggers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/LeadersAndLaggers.png)
+![Gainers and Losers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/GainersAndLosers.png)
 
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/CostVsValuation.png)
 
