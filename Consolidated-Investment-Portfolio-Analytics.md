@@ -5,7 +5,7 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics#consolidated-investment-p
 URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ## Example Output
-How do I know if I'm actually better off than just buying an ETF that tracks S&P 500 (e.g. SPY)?
+How do I know if I'm actually better off than just buying an ETF that tracks S&P 500 (e.g. SPY)? Well...definitely not 5 years ago when I didn't quite know what I was doing!
 ![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioPerformance.png)
 
 Breakdown of daily change in unrealised PnL
