@@ -8,7 +8,7 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 How do I know if I'm actually better off than just buying an ETF that tracks S&P 500 (e.g. SPY)? Well...apparently not 5 years ago when I didn't quite know what I was doing!
 ![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioPerformance.png)
 
-Breakdown of daily fluctuation in portfolio valuation
+Breakdown of daily fluctuation in portfolio valuation (excluding FX effects)
 ![Gainers and Losers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/GainersAndLosers.png)
 
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/CostVsValuation.png)
