@@ -11,6 +11,8 @@ How do I measure whether I'm actually better off than simply buying an ETF that 
 Breakdown of daily fluctuation in portfolio valuation
 ![Gainers and Losers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/GainersAndLosers.png)
 
+![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldingsPerformance.png)
+
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/CostVsValuation.png)
 
 ![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/Last_6M_RealisedPnL.png)
@@ -20,8 +22,6 @@ Breakdown of daily fluctuation in portfolio valuation
 ![Asset Allocation & Currency Exposure](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/AssetAllocationAndCurrencyExposure.png)
 
 ![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldings.png)
-
-![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldingsPerformance.png)
 
 ![Product Type Breakdown](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioCompositionBySecurityType.png)
 
