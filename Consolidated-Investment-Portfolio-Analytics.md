@@ -8,6 +8,7 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 How do I measure whether I'm actually better off (and by how much) managing my own portfolio, than simply buying an ETF that tracks S&P 500 (e.g. SPY)?
 
 ![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioPerformance.png)
+Source: Yahoo Finance, my calculations
 
 Breakdown of daily fluctuation in portfolio valuation
 ![Gainers and Losers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/GainersAndLosers.png)
