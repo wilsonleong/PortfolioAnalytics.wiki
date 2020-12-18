@@ -5,11 +5,11 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics#consolidated-investment-p
 URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ## Example Output
-**How do I measure whether I'm actually better off (and by how much) managing my own portfolio, than simply buying an ETF that tracks S&P 500 (e.g. SPY)?**
+How do I measure whether I'm actually better off (and by how much) managing my own portfolio, than simply buying an ETF that tracks S&P 500 (e.g. SPY)?
 
 ![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioPerformance.png)
 
-**Breakdown of daily fluctuation in portfolio valuation**
+Breakdown of daily fluctuation in portfolio valuation
 ![Gainers and Losers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/GainersAndLosers.png)
 
 ![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldingsPerformance.png)
