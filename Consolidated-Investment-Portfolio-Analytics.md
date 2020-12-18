@@ -11,6 +11,7 @@ How do I measure whether I'm actually better off (and by how much) managing my o
 
 Breakdown of daily fluctuation in portfolio valuation
 ![Gainers and Losers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/GainersAndLosers.png)
+Source: Yahoo Finance, my calculations
 
 ![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldingsPerformance.png)
 Source: Yahoo Finance, my calculations
