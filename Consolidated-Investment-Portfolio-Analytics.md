@@ -16,6 +16,7 @@ Breakdown of daily fluctuation in portfolio valuation
 Source: Yahoo Finance, my calculations
 
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/CostVsValuation.png)
+Source: Yahoo Finance, my calculations
 
 ![Last 6M PnL](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/Last_6M_RealisedPnL.png)
 
