@@ -21,12 +21,26 @@ This module handles the following:
 * Weighted average cost calculation (when selling)
 * Handling of uninvested cash balances
 
-List of functions:
+### List of functions:
+
+
 * `ConnectToMongoDB()`
 * `InsertPlatform(PlatformName, Currency)`
 * `InsertSecurity(db, SecurityCode, SecurityAssetClass, SecurityAssetType, SecurityCategory, SecurityName, SecurityCcy, SecurityFXCode, BBGPriceMultiplier, FundHouse, YahooFinanceTicker)`
 * `GetPlatformCurrency(platform)`
 * `GetSecurityCurrency(security)`
+* `GetWeightedAvgCost(TransactionDate, BBGCode, Quantity, Platform)`
+* `InsertTransaction(db, Platform, Date, Type, BBGCode, CostInPlatformCcy, PriceInSecurityCcy, Quantity, Dividend=None, Comment=None)`
+* `UpdateLatestFXrates()`
+* `UpdateLatestBullionRates()`
+* `InitialSetup()`
+* `InsertHistTransactions()`
+* `GetAllTransactions()`
+* `GetSecurities()`
+* `GetYahooFinanceTicker(bbgcode)`
+* `GetTransactionsETFs()`
+* `GetBankAndCashBalances()`
+* `GetETFDataDataRanges(bbgcode)`
 
 **mdata.py**
 * Yahoo Finance API
