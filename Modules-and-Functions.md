@@ -21,9 +21,7 @@ This module handles the following:
 * Weighted average cost calculation (when selling)
 * Handling of uninvested cash balances
 
-### Functions
-
-#### Processing
+### Functions: processing
 * `ConnectToMongoDB()`
 * `InsertPlatform(PlatformName, Currency)`
 * `InsertSecurity(db, SecurityCode, SecurityAssetClass, SecurityAssetType, SecurityCategory, SecurityName, SecurityCcy, SecurityFXCode, BBGPriceMultiplier, FundHouse, YahooFinanceTicker)`
@@ -33,7 +31,7 @@ This module handles the following:
 * `InitialSetup()`
 * `InsertHistTransactions()`
 
-#### Return data
+### Functions: return data
 * `GetPlatformCurrency(platform)`
 * `GetSecurityCurrency(security)`
 * `GetWeightedAvgCost(TransactionDate, BBGCode, Quantity, Platform)`
