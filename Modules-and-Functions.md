@@ -22,7 +22,7 @@ This module handles the following:
 * Handling of uninvested cash balances
 
 ### Functions: processing
-`ConnectToMongoDB()
+`ConnectToMongoDB()`
 This function establishes the connection to the MongoDB
 
 
