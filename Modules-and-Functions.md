@@ -26,11 +26,14 @@ This module handles the following:
 <br>This function establishes the connection to the MongoDB.
 
 `InsertPlatform(PlatformName, Currency)`
-<br>This function adds a record of Platform to the setup table.
+<br>This function adds a record to the **Platform** table.
+
+`InsertSecurity(db, SecurityCode, SecurityAssetClass, SecurityAssetType, SecurityCategory, SecurityName, SecurityCcy, SecurityFXCode, BBGPriceMultiplier, FundHouse, YahooFinanceTicker)`
+<br>This function adds a record to the **Security** table.
 
 
-* `InsertPlatform(PlatformName, Currency)`
-* `InsertSecurity(db, SecurityCode, SecurityAssetClass, SecurityAssetType, SecurityCategory, SecurityName, SecurityCcy, SecurityFXCode, BBGPriceMultiplier, FundHouse, YahooFinanceTicker)`
+
+* 
 * `InsertTransaction(db, Platform, Date, Type, BBGCode, CostInPlatformCcy, PriceInSecurityCcy, Quantity, Dividend=None, Comment=None)`
 * `UpdateLatestFXrates()`
 * `UpdateLatestBullionRates()`
