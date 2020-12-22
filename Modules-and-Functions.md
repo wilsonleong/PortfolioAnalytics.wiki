@@ -26,19 +26,30 @@ This module handles the following:
 <br>This function establishes the connection to the MongoDB.
 
 `InsertPlatform(PlatformName, Currency)`
-<br>This function adds a record to the **Platform** table.
+<br>This function inserts a record to the **Platform** table.
 
 `InsertSecurity(db, SecurityCode, SecurityAssetClass, SecurityAssetType, SecurityCategory, SecurityName, SecurityCcy, SecurityFXCode, BBGPriceMultiplier, FundHouse, YahooFinanceTicker)`
-<br>This function adds a record to the **Security** table.
+<br>This function inserts a record to the **Security** table.
 
+`InsertTransaction(db, Platform, Date, Type, BBGCode, CostInPlatformCcy, PriceInSecurityCcy, Quantity, Dividend=None, Comment=None)`
+<br>This function inserts a record to the **Transactions** table.
 
+`UpdateLatestFXrates()`
+<br>This function collects the latest FX rates (via Yahoo Finance API) of a list of predefined currency pairs. NOTE: Previously, the data was collected via Bloomberg Terminal API, hence the data field names.
+
+`UpdateLatestBullionRates()`
+<br>This function collects the latest precious metal rates (via Yahoo Finance API) of a list of predefined commodities.
+
+`InitialSetup()`
+<br>This function runs the initial setup of the following:
+* Platforms
+* Securities
+
+`InsertHistTransactions(start_date=datetime.datetime(2020,12,1)`
+<br>This function inserts transactions from the specified start date (old records are removed first).
+ 
 
 * 
-* `InsertTransaction(db, Platform, Date, Type, BBGCode, CostInPlatformCcy, PriceInSecurityCcy, Quantity, Dividend=None, Comment=None)`
-* `UpdateLatestFXrates()`
-* `UpdateLatestBullionRates()`
-* `InitialSetup()`
-* `InsertHistTransactions()`
 
 ### Functions: return data
 * `GetPlatformCurrency(platform)`
