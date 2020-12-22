@@ -23,6 +23,8 @@ This module handles the following:
 
 ### Functions: processing
 * `ConnectToMongoDB()`
+This function establishes the connection to the MongoDB
+
 * `InsertPlatform(PlatformName, Currency)`
 * `InsertSecurity(db, SecurityCode, SecurityAssetClass, SecurityAssetType, SecurityCategory, SecurityName, SecurityCcy, SecurityFXCode, BBGPriceMultiplier, FundHouse, YahooFinanceTicker)`
 * `InsertTransaction(db, Platform, Date, Type, BBGCode, CostInPlatformCcy, PriceInSecurityCcy, Quantity, Dividend=None, Comment=None)`
