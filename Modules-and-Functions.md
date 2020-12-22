@@ -22,8 +22,11 @@ This module handles the following:
 * Handling of uninvested cash balances
 
 List of functions:
-`ConnectToMongoDB()`
-
+* `ConnectToMongoDB()`
+* `InsertPlatform(PlatformName, Currency)`
+* `InsertSecurity(db, SecurityCode, SecurityAssetClass, SecurityAssetType, SecurityCategory, SecurityName, SecurityCcy, SecurityFXCode, BBGPriceMultiplier, FundHouse, YahooFinanceTicker)`
+* `GetPlatformCurrency(platform)`
+* `GetSecurityCurrency(security)`
 
 **mdata.py**
 * Yahoo Finance API
