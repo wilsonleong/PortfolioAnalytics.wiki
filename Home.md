@@ -1,7 +1,7 @@
 ## Project Description
 https://github.com/wilsonleong/PortfolioAnalytics#consolidated-investment-portfolio-analytics
 
-## Project Kanban
+## Project Kanban Board
 https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ## Example Output
