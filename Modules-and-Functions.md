@@ -1,6 +1,6 @@
 # (work in progress)
 
-### main.py
+#### main.py
 This module runs the main application
 
 The process goes like this:
