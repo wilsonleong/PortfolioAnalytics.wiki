@@ -23,7 +23,7 @@ This module handles the following:
 
 ### Functions: processing
 `ConnectToMongoDB()`
-This function establishes the connection to the MongoDB
+<br>This function establishes the connection to the MongoDB
 
 
 * `InsertPlatform(PlatformName, Currency)`
