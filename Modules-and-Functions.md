@@ -1,5 +1,17 @@
 # (work in progress)
 
+### main.py
+This module runs the main application
+
+The process goes like this:
+1. Setup: update platform and security referential, cash balances -> cache on DB
+2. Setup: process new transactions
+3. Market data: collect the latest (including intra-day) NAV of supported stocks, ETFs and mutual funds with existing holdings -> cache on DB
+4. Market data: collect the latest (including intra-day) FX rates -> cache on DB
+5. Market data: collect historical EOD USDHKD exchange rates -> cache on DB
+6. Market data: collect historical EOD market data of supported stocks, ETFs and mutual funds including those already sold -> cache on DB
+7. Calculations: compute portfolio summary and IRR%s -> cache on DB
+8. Visualisations: load cached data from DB and plot various charts
 
 **main.py**
 * Runs the main application
