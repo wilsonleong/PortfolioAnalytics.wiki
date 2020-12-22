@@ -1,6 +1,6 @@
 # (work in progress)
 
-### main.py
+## main.py
 This module runs the main application
 
 The process goes like this:
@@ -13,13 +13,17 @@ The process goes like this:
 7. Calculations: compute portfolio summary and IRR%s -> cache on DB
 8. Visualisations: load cached data from DB and plot various charts
 
-### setup.py
+## setup.py
 This module handles the following:
 * Connects to MongoDB
 * Platform and securities referential
 * Transactions processing
 * Weighted average cost calculation (when selling)
 * Handling of uninvested cash balances
+
+List of functions:
+`ConnectToMongoDB()`
+
 
 **mdata.py**
 * Yahoo Finance API
