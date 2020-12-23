@@ -229,8 +229,38 @@ This module handles the following:
 <br>This function displays the portfolio returns, bench-marked against S&P 500 returns.
 ![DisplayReturnPct()](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/PortfolioPerformance.png)
 
-`xxx`
-<br>yyy
+`PlotPortfolioComposition()`
+<br>This function plots a donut chart of the portfolio composition by predefined categories
+![PlotPortfolioComposition()](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/PortfolioComposition.png)
+
+`PlotAssetAllocationCurrencyExposure(group_small_items=0.01)`
+<br>This function plots a donut chart of asset allocation and currency exposure; it can group items below a threshold into a single group.
+![PlotAssetAllocationCurrencyExposure(group_small_items=0.01)](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/AssetAllocationAndCurrencyExposure.png)
+
+`PlotPortfolioCompositionBy(by='SecurityType', inc_cash=True)`
+<br>This function plots a donut chart of the portfolio broken down by a specified data field, e.g. Product Type / Fund House.
+![PlotPortfolioCompositionBy(by='SecurityType', inc_cash=True)](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/PortfolioCompositionBySecurityType.png)
+
+`PlotCostvsVal(period='6M', platform=None)`
+<br>This function plots the historical investment cost against valuation.
+![PlotCostvsVal(period='6M', platform=None)](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/CostVsValuation.png)
+
+`PlotTopHoldings()`
+<br>This function plots the top holdings in the portfolio, displayed in both HKD value and % of portfolio total.
+![PlotTopHoldings()](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/TopHoldings.png)
+
+`PlotRealisedPnLOverTime(period='6M')`
+<br>This function plots a stacked bar chart of realised PnL (dividends vs capital gains) over the specified period.
+![PlotRealisedPnLOverTime(period='6M')](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/Last_6M_RealisedPnL.png)
+
+`PlotPerformanceOfHoldings(period='3M')`
+<br>This function plots the performance of top holdings over a specified period.
+![PlotPerformanceOfHoldings(period='3M')](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/TopHoldingsPerformance.png)
+
+`PlotLeadersAndLaggers(period=None, top_n=5)`
+<br>This function plots the gainers and losers over a specified period.
+![PlotLeadersAndLaggers(period=None, top_n=5)](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/GainersAndLosers.png)
+
 
 
 ## pad.py
