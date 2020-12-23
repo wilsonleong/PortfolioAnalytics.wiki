@@ -151,6 +151,31 @@ This module handles the following:
 * Realised and unrealised PnL
 * Adjustment: 1 fund -> allocation to 3 asset classes
 
+#### Functions: processing
+
+`GetPortfolioSummary()`
+<br>This function computes the portfolio summary; it also adjusts for Allianz Income & Growth by splitting this fund into 3 separate asset classes
+
+`GetPortfolioSummaryIncCash()`
+<br>This function computes the portfolio summary, including cash and gold balances.
+
+`CalcPortfolioSummaryAndCacheOnDB()`
+<br>This function calls the computation of portfolio summary (original, adjusted), and portfolio summary including cash/gold, and cache them on MongoDB.
+
+#### Functions: returns data/object
+
+`GetHistoricalRealisedPnL()`
+<br>This function returns the historical **realised PnL**.
+
+`GetPortfolioSummaryFromDB(summary_type='Original')`
+<br>This function collects the cached portfolio summary from MongoDB.
+
+`GetPnLUnrealised()`
+<br>This function returns the **unrealised PnL**.
+
+`TopHoldings()`
+<br>This function returns the top holdings in the consolidated portfolio.
+
 
 
 ## calc_returns.py
