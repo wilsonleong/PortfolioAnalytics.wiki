@@ -120,6 +120,15 @@ This module handles the following:
 ## calc_fx.py
 * FX conversions
 
+`ConvertFX(ccy_source, ccy_target)`
+<br>This function returns the FX conversion rate, using latest live rate from Yahoo Finance API (to be called during initialisation only).
+
+`GetFXRate(target_ccy, original_ccy)`
+<br>This function returns the FX conversion rate, using cached data from MongoDB (available for predefined list of currencies only).
+
+
+`ConvertTo(target_ccy, original_ccy, original_amount)`
+<br>This function converts the amount from one currency to another, using cached data from MongoDB (available for predefined list of currencies only).
 
 
 
