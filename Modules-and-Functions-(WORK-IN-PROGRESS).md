@@ -1,5 +1,3 @@
-# (work in progress)
-
 ## main.py
 This module runs the main application
 
