@@ -126,7 +126,6 @@ This module handles the following:
 `GetFXRate(target_ccy, original_ccy)`
 <br>This function returns the FX conversion rate, using cached data from MongoDB (available for predefined list of currencies only).
 
-
 `ConvertTo(target_ccy, original_ccy, original_amount)`
 <br>This function converts the amount from one currency to another, using cached data from MongoDB (available for predefined list of currencies only).
 
@@ -136,10 +135,10 @@ This module handles the following:
 * Latest NAV processing (both Yahoo Finance API and manual input of unsupported mutual funds)
 
 `ProcessLastNAV()`
-This function processes the latest NAV (both from Yahoo Finance API for stocks & ETFs, as well as manual input source for mutual funds), gets the latest FX conversion rates from security currency to platform currency, and stores it on MongoDB.
+<br>This function processes the latest NAV (both from Yahoo Finance API for stocks & ETFs, as well as manual input source for mutual funds), gets the latest FX conversion rates from security currency to platform currency, and stores it on MongoDB.
 
 `GetLastNAV()`
-The function collects the cached latest NAV data along with FX conversion rates from MongoDB (to feed into the portfolio summary computation).
+<br>The function collects the cached latest NAV data along with FX conversion rates from MongoDB (to feed into the portfolio summary computation).
 
 
 
