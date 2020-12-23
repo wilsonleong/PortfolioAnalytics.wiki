@@ -85,11 +85,7 @@ This module handles the following:
 * Get historical FX rates
 * Historical NAV processing, cache on MongoDB
 
-`GetLatestPrice(ticker, display_log=False)`
-<br>This function gets the latest price of the specified security.
-
-`Ccypair2YFTicker(ccypair)`
-<br>This function converts a currency pair into Yahoo Finance ticker.
+#### Functions: processing
 
 `UpdateLastNAV()`
 <br>This function gets the latest NAV for the list of predefined securities, and stores it on the same file.
@@ -100,17 +96,25 @@ This module handles the following:
 * fills dates of market holidays with the previous prices
 * saves the data on MongoDB
 
-`GetHistoricalData(bbgcode=None, start_date=None)`
-<br>This function collects the cached historical data of the specified security from MongoDB.
-
 `ProcessHistoricalUSDHKD()`
 <br>This function collects the historical USDHKD rate and stores it on MongoDB.
 
-`GetHistoricalUSDHKD()`
-<br>This function collects the cached historical USDHKD rate from MongoDB (for converting into base currency HKD).
-
 `ProcessHistoricalSPX()`
 <br>This function collects the historical S&P 500 closing price and stores it on MongoDB.
+
+#### Functions: returns data/object
+
+`Ccypair2YFTicker(ccypair)`
+<br>This function converts a currency pair into Yahoo Finance ticker.
+
+`GetLatestPrice(ticker, display_log=False)`
+<br>This function gets the latest price of the specified security.
+
+`GetHistoricalData(bbgcode=None, start_date=None)`
+<br>This function collects the cached historical data of the specified security from MongoDB.
+
+`GetHistoricalUSDHKD()`
+<br>This function collects the cached historical USDHKD rate from MongoDB (for converting into base currency HKD).
 
 `GetHistoricalSPX()`
 <br>This function collects the cached historical S&P 500 closing price from MongoDB (for bench-marking portfolio returns against).
