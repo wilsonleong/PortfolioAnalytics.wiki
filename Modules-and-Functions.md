@@ -179,11 +179,32 @@ This module handles the following:
 
 
 ## calc_returns.py
-* Modified Dietz Return (time-weighted): suitable measurement for a fund manager (emphasizes on overall trading decisions)
 * Internal Rate of Return (money-weighted): suitable measurement for an individual investor (emphasizes on impacts of in/out flows)
 * Yahoo Finance API (historical prices, FX rates)
 * Historical cost vs valuation
 * Calculates returns of benchmark (S&P 500)
+
+#### Functions: processing
+
+`CalcIRRAndCacheOnDB()`
+<br>This function calculates the IRR (Internal Rate of Return) of a predefined list of date ranges for the entire consolidated portfolio, and caches them on MongoDB.
+
+#### Functions: returns data/object
+
+`CalcIRR(platform=None, bbgcode=None, period=None)`
+<br>This function calculates the IRR (Internal Rate of Return) of the specified platform, ticker, and date range.
+
+`GetIRRFromDB()`
+<br>This function collects the cached IRR from MongoDB.
+
+`CalcPortfolioHistoricalValuation(platform=None, bbgcode=None, start_date=None)`
+<br>This function calculates the historical valuation of the specified platform, ticker, and start date - this is used in the plot over time of cost vs valuation.
+
+`CalcPortfolioHistoricalCost(platform=None, start_date=None, base_ccy='HKD')`
+<br>This function calculates the historical investment cost of the entire portfolio (or specified platform) - this is used in the plot over time of cost vs valuation..
+
+`GetSPXReturns()`
+<br>This function returns the S&P 500 performance for a predefined list of date ranges - this is used in the bench-marking of the portfolio performance.
 
 
 
