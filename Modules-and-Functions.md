@@ -9,6 +9,8 @@ This module runs the main application. The process goes like this:
 7. Calculations: compute portfolio summary and IRR%s -> cache on DB
 8. Visualisations: load cached data from DB and plot various charts
 
+
+
 ## setup.py
 This module handles the following:
 * Connects to MongoDB
@@ -75,6 +77,8 @@ This module handles the following:
 `GetBankAndCashBalances()`
 <br>This function gets the separate data source (XLSX) for bank, cash, and gold balances.
 
+
+
 ## mdata.py
 * Yahoo Finance API
 * Get historical NAV
@@ -116,13 +120,26 @@ This module handles the following:
 ## calc_fx.py
 * FX conversions
 
+
+
+
 ## calc_val.py
 * Latest NAV processing (both Yahoo Finance API and manual input of unsupported mutual funds)
+
+`ProcessLastNAV()`
+This function processes the latest NAV (both from Yahoo Finance API for stocks & ETFs, as well as manual input source for mutual funds), gets the latest FX conversion rates from security currency to platform currency, and stores it on MongoDB.
+
+`GetLastNAV()`
+The function collects the cached latest NAV data along with FX conversion rates from MongoDB (to feed into the portfolio summary computation).
+
+
 
 ## calc_summary.py
 * Portfolio summary, inc. uninvested cash
 * Realised and unrealised PnL
 * Adjustment: 1 fund -> allocation to 3 asset classes
+
+
 
 ## calc_returns.py
 * Modified Dietz Return (time-weighted): suitable measurement for a fund manager (emphasizes on overall trading decisions)
@@ -130,6 +147,8 @@ This module handles the following:
 * Yahoo Finance API (historical prices, FX rates)
 * Historical cost vs valuation
 * Calculates returns of benchmark (S&P 500)
+
+
 
 ## viz.py
 * Portfolio Performance (IRR) vs Benchmark (S&P 500)
@@ -142,10 +161,14 @@ This module handles the following:
 * Product Type Breakdown
 * Holdings by Fund House
 
+
+
 ## pad.py
 * PAD reporting
 * Transactions list
 * Holdings summary (balance b/f and c/f)
+
+
 
 ## util.py
 * handling of date range periods
