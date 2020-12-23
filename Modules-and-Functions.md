@@ -1,4 +1,4 @@
-## (WORK IN PROGRESS)
+# (WORK IN PROGRESS)
 
 ## main.py
 This module runs the main application
