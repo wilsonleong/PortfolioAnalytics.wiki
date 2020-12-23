@@ -268,6 +268,13 @@ This module handles the following:
 * Transactions list
 * Holdings summary (balance b/f and c/f)
 
+`GetTransactionList(DateFrom, DateTo)`
+<br>This function generates the list of transactions based on input start and end dates - to be pasted into PAD declaration form.
+
+
+`GetHoldingsSummary(DateFrom, DateTo)`
+<br>This function generates the list of portfolio holdings including balance b/f and balance c/f - to be pasted into the PAD declaration form.
+
 
 
 ## util.py
