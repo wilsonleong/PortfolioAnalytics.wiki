@@ -22,9 +22,6 @@ This module handles the following:
 * Handling of uninvested cash balances
 
 ### Functions: processing
-`ConnectToMongoDB()`
-<br>This function establishes the connection to the MongoDB.
-
 `InsertPlatform(PlatformName, Currency)`
 <br>This function inserts a record to the **Platform** table.
 
@@ -49,6 +46,9 @@ This module handles the following:
 <br>This function inserts transactions from the specified start date (old records are removed first).
 
 ### Functions: return data
+`ConnectToMongoDB()`
+<br>This function establishes the connection to the MongoDB.
+
 * `GetPlatformCurrency(platform)`
 * `GetSecurityCurrency(security)`
 * `GetWeightedAvgCost(TransactionDate, BBGCode, Quantity, Platform)`
