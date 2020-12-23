@@ -1,5 +1,3 @@
-# (WORK IN PROGRESS)
-
 ## main.py
 This module runs the main application. The process goes like this:
 1. Setup: update platform and security referential, cash balances -> cache on DB
