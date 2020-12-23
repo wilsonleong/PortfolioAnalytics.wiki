@@ -49,15 +49,35 @@ This module handles the following:
 `ConnectToMongoDB()`
 <br>This function establishes the connection to the MongoDB.
 
-* `GetPlatformCurrency(platform)`
-* `GetSecurityCurrency(security)`
-* `GetWeightedAvgCost(TransactionDate, BBGCode, Quantity, Platform)`
-* `GetAllTransactions()`
-* `GetSecurities()`
-* `GetYahooFinanceTicker(bbgcode)`
-* `GetTransactionsETFs()`
-* `GetBankAndCashBalances()`
-* `GetETFDataDataRanges(bbgcode)`
+`GetPlatformCurrency(platform)`
+<br>This function gets the currency of the specified platform.
+
+`GetSecurityCurrency(security)`
+<br>This function gets the currency of the specified security.
+
+`GetWeightedAvgCost(TransactionDate, BBGCode, Quantity, Platform)`
+<br>This function gets the weighted average cost for the specified security and platform, returned in the specified platform's currency.
+
+`GetWeightedAvgCostPerUnitInSecCcy(bbgcode, platform)`
+<br>This function gets the weighted average cost per unit for the specified security and platform, returned in the security's currency using the latest FX conversion rates.
+
+`GetAllTransactions()`
+<br>This function gets all the transactions on the DB, returned as a pandas data frame.
+
+`GetSecurities()`
+<br>This function gets all the full list of security referential on the DB, returned as a pandas data frame.
+
+`GetYahooFinanceTicker(bbgcode)`
+<br>This function converts a Bloomberg ticker code (unique identifier - supports all instruments) into Yahoo Finance ticker (does not support most mutual funds), in order to call the Yahoo Finance APIs.
+
+`GetTransactionsETFs()`
+<br>This function gets the list of transactions of those instruments supported by Yahoo Finance, i.e. stocks, ETFs, and very limited mutual funds. NOTE: The naming of this function is because only ETFs were in scope originally.
+
+`GetETFDataDataRanges(bbgcode)`
+<br>This function gets the start and end dates for the security (supported by Yahoo Finance), so that historical prices can be collected for specified dates only.
+
+`GetBankAndCashBalances()`
+<br>This function gets the separate data source (XLSX) for bank, cash, and gold balances.
 
 **mdata.py**
 * Yahoo Finance API
