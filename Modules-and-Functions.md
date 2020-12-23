@@ -219,6 +219,18 @@ This module handles the following:
 * Product Type Breakdown
 * Holdings by Fund House
 
+`DisplayPnL()`
+<br>This function displays a summary of realised and unrealised PnL in plain text format in the console
+
+`DisplayPortfolioSummary()`
+<br>This function displays a summary of the portfolio in plain text format in the console
+
+`DisplayReturnPct()`
+<br>This function displays the portfolio returns, bench-marked against S&P 500 returns.
+![DisplayReturnPct()](https://github.com/wilsonleong/PortfolioAnalytics/raw/main/screenshots/PortfolioPerformance.png)
+
+`xxx`
+<br>yyy
 
 
 ## pad.py
