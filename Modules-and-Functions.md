@@ -272,3 +272,7 @@ This module handles the following:
 
 ## util.py
 * handling of date range periods
+
+`GetStartDate(period=None)`
+<br>This function returns the start date based on the input period (YTD, 1W, 1M, 3M, 6M, 1Y, 3Y, 5Y).
+
