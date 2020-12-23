@@ -21,7 +21,7 @@ This module handles the following:
 * Weighted average cost calculation (when selling)
 * Handling of uninvested cash balances
 
-### Functions: processing
+#### Functions: processing
 `InsertPlatform(PlatformName, Currency)`
 <br>This function inserts a record to the **Platform** table.
 
@@ -45,7 +45,7 @@ This module handles the following:
 `InsertHistTransactions(start_date=datetime.datetime(2020,12,1)`
 <br>This function inserts transactions from the specified start date (old records are removed first).
 
-### Functions: return data/objects
+#### Functions: return data/objects
 `ConnectToMongoDB()`
 <br>This function establishes the connection to the MongoDB.
 
