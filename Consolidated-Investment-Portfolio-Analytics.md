@@ -5,7 +5,7 @@ URL: https://github.com/wilsonleong/PortfolioAnalytics#consolidated-investment-p
 URL: https://github.com/wilsonleong/PortfolioAnalytics/projects/1
 
 ## Example Output
-How do I measure whether I'm actually better off (and by how much) managing my own portfolio, than simply buying an ETF that tracks S&P 500 (e.g. SPY)?
+How do I measure whether I'm actually better off (and by how much) managing my own portfolio, than simply buying an ETF that tracks S&P 500 (e.g. SPY)? --> benchmark my portfolio IRR (internal rate of return) against S&P 500 returns
 
 ![Portfolio Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioPerformance.png)
 
