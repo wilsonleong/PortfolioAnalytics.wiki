@@ -12,6 +12,8 @@ How do I measure whether I'm actually better off (and by how much) managing my o
 Breakdown of daily fluctuation in portfolio valuation
 ![Gainers and Losers](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/GainersAndLosers.png)
 
+![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldings.png)
+
 ![Top Holdings Performance](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldingsPerformance.png)
 
 ![Investment Cost vs Valuation](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/CostVsValuation.png)
@@ -21,8 +23,6 @@ Breakdown of daily fluctuation in portfolio valuation
 ![Portfolio Composition](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioComposition.png)
 
 ![Asset Allocation & Currency Exposure](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/AssetAllocationAndCurrencyExposure.png)
-
-![Top Holdings](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/TopHoldings.png)
 
 ![Product Type Breakdown](https://github.com/wilsonleong/PortfolioAnalytics/blob/main/screenshots/PortfolioCompositionBySecurityType.png)
 
